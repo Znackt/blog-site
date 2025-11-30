@@ -1,0 +1,93 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #f3f3f3;
+    color: #222;
+    line-height: 1.6;
+}
+
+/* Header */
+.header-div {
+    text-align: center;
+    background: white;
+    padding: 25px 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+.header-div h1 {
+    margin: 0;
+    font-size: 34px;
+}
+
+.tagline {
+    margin-top: 6px;
+    font-size: 14px;
+    opacity: 0.7;
+}
+
+/* Blog wrapper */
+.blog-div {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.blog-upper-div {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+/* Title */
+.header-text {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+/* Follow section */
+.follow-div {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.author {
+    margin: 0;
+}
+
+.follow-button {
+    padding: 6px 14px;
+    border-radius: 6px;
+    border: none;
+    background: #0099ff;
+    color: white;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.follow-button:hover {
+    background: #0077cc;
+}
+
+/* Blog content */
+.blog-image {
+    width: 100%;
+    max-height: 450px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.content-part p {
+    text-align: left;
+    margin-bottom: 16px;
+}
+
+h5 {
+    font-size: 16px;
+    opacity: 0.7;
+    margin-bottom: 15px;
+}
